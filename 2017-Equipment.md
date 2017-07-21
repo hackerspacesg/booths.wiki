@@ -8,5 +8,6 @@
 |Vertical antenna kit (100m rope, 100m 5A wire, 30m RG58, 3 hose clamps, reel of 10kg fishing line, ELCB, gloves, 1kg mallet)|Roland's apartment|Roland|
 |15* 1.2m Steel Poles|Roland's apartment|Roland|
 |VGA monitor and USB keyboard for Hong Phuc|HackerspaceSG|Roland|
+[Buddipole Package (tripod, pole, instructions, guy kit, coils, 2 extenders, 3 antennas)|Roland's apartment|Roland|
 
 power strips
