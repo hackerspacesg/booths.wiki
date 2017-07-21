@@ -13,5 +13,5 @@
 |Amateur Radio pull-up banner|HackerspaceSG|Roland|
 |VGA monitor and USB keyboard for Hong Phuc|HackerspaceSG|Roland|
 |10 Acrylic A3 poster holders|HackerspaceSG|Roland|
-|2 * power strip|HackerspaceSG|Roland|
+|3 * power strip, string, tape, knife, cutters, cable ties, stickers|HackerspaceSG|Roland|
 |Artificial Ground|HackerspaceSG|Roland|
