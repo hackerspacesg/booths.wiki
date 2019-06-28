@@ -66,3 +66,6 @@ A 3D-printed Raspberry-Pi-powered WiFi microscope. The Openflexure microscope a 
 - Saad Chinoy: Professional geek and microscopist.
 - Dyana Wu: Discrete geek. (Sat)
 - Marco Antonio: Robot vision specialist. (Fri, meet at HackerspaceSG 9-10AM)
+
+# Paperwork
+[Signed Agreement](https://github.com/hackerspacesg/booths/blob/master/Maker-Faire-2018/MF-Spore-Maker-Agreement-2018-HackerspaceSG-signed.pdf)
